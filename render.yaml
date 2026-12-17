@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: captures-by-vamshi
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 22.14.0
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ADMIN_DEFAULT_EMAIL
+        value: kommuvamshi4@gmail.com
+      - key: ADMIN_DEFAULT_PASSWORD
+        value: Vamshi@Studio2026
